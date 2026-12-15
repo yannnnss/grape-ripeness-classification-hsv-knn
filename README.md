@@ -8,11 +8,6 @@ Klasifikasi kematangan buah anggur — **muda (`1unripe`)**, **setengah matang (
 > Tugas Mandiri Mata Kuliah Pengolahan Citra Digital (22TIF0262)  
 > Program Studi Teknik Informatika S1 — Semester V
 
-## 👤 Identitas
-- **Nama:** Rovian Dia Usofa
-- **NIM:** 241011401241
-- **Dosen:** Patricia Octavia
-
 ## ✨ Fitur
 - Ekstraksi fitur warna HSV (mean & standard deviation) — 6 dimensi fitur
 - Klasifikasi dengan K-Nearest Neighbor (K = 3)
