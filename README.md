@@ -5,8 +5,8 @@ Klasifikasi kematangan buah anggur (muda, setengah matang, matang) menggunakan f
 
 Klasifikasi kematangan buah anggur — **muda (`1unripe`)**, **setengah matang (`2mid_ripe`)**, dan **matang (`3ripe`)** — menggunakan ekstraksi fitur warna HSV dan algoritma K-Nearest Neighbor (KNN), dilengkapi antarmuka web berbasis Streamlit.
 
-> Tugas Mandiri Mata Kuliah Pengolahan Citra Digital (22TIF0262)  
-> Program Studi Teknik Informatika S1 — Semester V
+> Tugas Mandiri Mata Kuliah Pengolahan Citra Digital
+> Program Studi Teknik Informatika S1 Semester V
 
 ## ✨ Fitur
 - Ekstraksi fitur warna HSV (mean & standard deviation) — 6 dimensi fitur
